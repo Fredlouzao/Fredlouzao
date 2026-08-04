@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou Frederico Louzão
 
-### 📊 Analista de Dados | Business Intelligence | Engenharia de Dados
+### 📊 Analista de Dados | Business Intelligence 
 
 Profissional da área de Dados com experiência em análise, tratamento e transformação de dados, desenvolvimento de dashboards e construção de processos de integração e ETL.
 
